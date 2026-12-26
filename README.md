@@ -2,6 +2,8 @@
 
 **Keenan Habeeb — a phone-sized stealth computer I designed and built**
 
+![Proteus enclosure in Blender — top shell, iteration 13](proteus-enclosure-cad.jpg)
+
 ## What it is
 
 Proteus is a complete computer roughly the size of a phone, just thicker. I designed the whole device, integrated every system, and built it to be carried and used anywhere without a desk, monitor, or outlet.
@@ -17,6 +19,8 @@ Proteus is a complete computer roughly the size of a phone, just thicker. I desi
 - **Xreal AR glasses** as the display — the screen lives on my face, not on the device
 - **USB-C splitter to HDMI + HDMI to micro-HDMI adapters** — the display chain that connects the glasses to the Pi
 - Swappable microSD cards as the operating system layer
+
+![Proteus hardware — Pi 5, battery board, and camera ribbons](proteus-hardware.jpg)
 
 ## Enclosure
 
